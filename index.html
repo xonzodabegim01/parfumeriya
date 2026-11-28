@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f3ef">
+  <meta name="description" content="LUXÉ BEAUTY — ayollar parfumeriyasi va kosmetika do‘koni">
+  <title>LUXÉ BEAUTY | Beauty Boutique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="topbar">✦ LUXÉ BEAUTY <span>Go‘zallik sizdan boshlanadi</span> <span class="topbar-right">500 000 so‘mdan yuqori buyurtmaga bepul yetkazib berish</span></div>
+  <header class="header">
+    <a class="brand" href="#home"><span class="brand-icon">L</span><span>LUXÉ<small>BEAUTY BOUTIQUE</small></span></a>
+    <button class="mobile-menu" id="mobileMenu" aria-label="Menyu">☰</button>
+    <nav id="nav">
+      <a href="#home" data-i18n="home">Bosh sahifa</a><a href="#catalog" data-i18n="catalog">Katalog</a><a href="#recommend" data-i18n="recommend">Tavsiyalar</a><a href="#about" data-i18n="about">Biz haqimizda</a><a href="#contact" data-i18n="contact">Aloqa</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="themeToggle" title="Tun / kun">☾</button>
+      <select id="language" aria-label="Til"><option value="uz">UZ</option><option value="ru">RU</option><option value="en">EN</option></select>
+      <button class="icon-button" id="searchToggle" title="Qidirish">⌕</button>
+      <button class="icon-button count-button" id="wishlistToggle" title="Yoqtirganlar">♡<i id="wishCount">0</i></button>
+      <button class="icon-button count-button" id="cartToggle" title="Savat">▢<i id="cartCount">0</i></button>
+    </div>
+  </header>
+  <div class="search-panel" id="searchPanel"><input id="globalSearch" type="search" placeholder="Atir, brend yoki mahsulot nomini qidiring..."><button id="closeSearch">✕</button></div>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">THE ART OF FEMININE BEAUTY</p>
+        <h1>O‘zingizga xos<br><em>go‘zallik</em> olami.</h1>
+        <p class="hero-description">Nafis iforlar, sevimli kosmetikalar va har kuningizga ilhom bag‘ishlaydigan go‘zallik tanlovlari.</p>
+        <div class="hero-buttons"><a class="button dark-button" href="#catalog">Kolleksiyani ko‘rish <span>↗</span></a><a class="simple-link" href="#recommend">Siz uchun tavsiyalar</a></div>
+        <p class="hero-note">✦ E’tibor bilan tanlangan. Mehr bilan taqdim etilgan.</p>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image"></div><div class="hero-frame"></div>
+        <div class="hero-card"><small>DISCOVER YOUR</small><strong>Signature<br>scent</strong><span>✧</span></div>
+        <div class="hero-caption">LUXURY · BEAUTY · YOU</div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div><span>✧</span><p><b>Tanlangan brendlar</b><small>Sevimli nomlar bir joyda</small></p></div>
+      <div><span>♡</span><p><b>Sizga mos tanlov</b><small>Yosh va didga mos tavsiyalar</small></p></div>
+      <div><span>♧</span><p><b>Qulay xarid</b><small>Savat va oson buyurtma</small></p></div>
+      <div><span>✦</span><p><b>Nafis tajriba</b><small>Har bir detalda go‘zallik</small></p></div>
+    </section>
+
+    <section class="section recommendation" id="recommend">
+      <div class="section-heading"><div><p class="eyebrow">PERSONAL BEAUTY EDIT</p><h2>Siz uchun <em>tanladik</em></h2></div><p>Yosh oralig‘ingizni belgilang — sizga mos mahsulotlarni ajratib beramiz.</p></div>
+      <div class="age-picker"><label for="ageSelect">Yosh oralig‘i</label><select id="ageSelect"><option value="18">18–24 yosh</option><option value="27">25–34 yosh</option><option value="39">35–44 yosh</option><option value="50">45+ yosh</option></select><button class="button dark-button" id="recommendButton">Tavsiyalarni ko‘rish ↗</button><small>Yosh tavsiyasi umumiy yo‘l-yo‘riq; tanlov shaxsiy did va teri xususiyatlariga bog‘liq.</small></div>
+      <div class="recommend-grid" id="recommendGrid"></div>
+    </section>
+
+    <section class="section catalog" id="catalog">
+      <div class="section-heading"><div><p class="eyebrow">THE BEAUTY COLLECTION</p><h2>Go‘zallik <em>kolleksiyasi</em></h2></div><p>Atirlar va kosmetika olamidan o‘zingizga yoqqanini toping.</p></div>
+      <div class="catalog-toolbar">
+        <div class="category-tabs" id="categoryTabs">
+          <button class="active" data-category="all">Barchasi</button><button data-category="perfume">Parfumeriya</button><button data-category="makeup">Pardoz</button><button data-category="skincare">Yuz parvarishi</button><button data-category="body">Tana parvarishi</button>
+        </div>
+        <div class="sort-tools"><span id="productCount">60 mahsulot</span><select id="sortSelect"><option value="featured">Tavsiya etilgan</option><option value="low">Arzonidan</option><option value="high">Qimmatidan</option><option value="name">Nomi bo‘yicha</option></select></div>
+      </div>
+      <div class="filters"><input id="catalogSearch" type="search" placeholder="Mahsulot yoki brendni qidiring..."><select id="ageFilter"><option value="all">Barcha yoshlar</option><option value="18">18–24 yosh</option><option value="27">25–34 yosh</option><option value="39">35–44 yosh</option><option value="50">45+ yosh</option></select><button id="resetFilters">Filtrlarni tozalash ↺</button></div>
+      <div class="product-grid" id="productGrid"></div><div class="empty-state hidden" id="emptyState">Bu so‘rov bo‘yicha mahsulot topilmadi.</div>
+    </section>
+
+    <section class="quote"><p class="eyebrow">A NOTE TO YOURSELF</p><h2>Go‘zallik — o‘zingizni<br><em>his qilish san’ati.</em></h2><span>✦</span></section>
+
+    <section class="section about" id="about"><div class="about-image"></div><div><p class="eyebrow">OUR BEAUTY PHILOSOPHY</p><h2>Nafislik —<br><em>mayda detallarda.</em></h2><p>LUXÉ BEAUTY — o‘z uslubini sevuvchi ayollar uchun yaratilgan go‘zallik makoni. Biz mashhur parfumeriya va kosmetika mahsulotlarini bir joyga jamlab, tanlovingizni osonlashtiramiz.</p><a class="simple-link" href="#catalog">Kolleksiyani kashf eting →</a></div></section>
+
+    <section class="newsletter" id="contact"><p class="eyebrow">THE LUXÉ LETTER</p><h2>Yangiliklardan <em>xabardor bo‘ling.</em></h2><p>Yangi kolleksiyalar va maxsus takliflar haqida birinchilardan bo‘lib biling.</p><form id="newsletterForm"><input type="email" placeholder="Email manzilingiz" required><button class="button dark-button">Obuna bo‘lish ↗</button></form><small>Demo forma: ma’lumotlar serverga yuborilmaydi.</small></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-icon">L</span><span>LUXÉ<small>BEAUTY BOUTIQUE</small></span></a><p>Go‘zallik sizdan boshlanadi.</p><div class="footer-links"><a href="#catalog">Katalog</a><a href="#about">Biz haqimizda</a><a href="#contact">Aloqa</a></div><small>© 2026 LUXÉ BEAUTY. Barcha huquqlar himoyalangan.</small></footer>
+
+  <div class="overlay hidden" id="overlay"></div>
+  <aside class="drawer" id="cartDrawer"><div class="drawer-header"><h3>Savatingiz</h3><button class="close-drawer" data-close>✕</button></div><div class="drawer-content" id="cartItems"></div><div class="drawer-footer"><div class="total"><span>Jami</span><b id="cartTotal">0 so‘m</b></div><button class="button dark-button full" id="checkoutButton">Buyurtma berish ↗</button><small>Namoyish versiyasi: haqiqiy to‘lov tizimi ulanmagan.</small></div></aside>
+  <aside class="drawer" id="wishlistDrawer"><div class="drawer-header"><h3>Yoqtirganlarim</h3><button class="close-drawer" data-close>✕</button></div><div class="drawer-content" id="wishlistItems"></div></aside>
+  <div class="modal hidden" id="productModal"><button class="modal-close" id="modalClose">✕</button><div id="modalContent"></div></div>
+  <div class="toast" id="toast"></div>
+  <script src="./index.js"></script>
+</body>
+</html>
